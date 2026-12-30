@@ -1,4 +1,4 @@
-# AutoWorth LK — Used Vehicle Fair Price Checker
+# AutoWorth LK - Used Vehicle Fair Price Checker
 
 Applied Machine Learning individual assignment project predicting Sri Lankan used vehicle prices using listings scraped from `riyasewana.com` (February 2026 snapshot).
 
@@ -9,12 +9,12 @@ Applied Machine Learning individual assignment project predicting Sri Lankan use
 - **Test Evaluation:** `R² = 0.8138`, `MAE = Rs. 705,197.29`, `RMSE = Rs. 1,574,203.91`.
 
 ## Repository Contents
-- `app.py` — Streamlit web application (`Fair Price Checker`).
-- `requirements.txt` — Dependencies (`scikit-learn==1.6.1` pinned to match serialized model).
-- `AutoWorth_LK.ipynb` — End-to-end Google Colab notebook (EDA, preprocessing, 5-fold CV, tuning, evaluation, Gradio UI).
-- `autoworth_model.pkl` — Serialized trained scikit-learn pipeline.
-- `vehicle_options.csv` — Dropdown/input reference options derived from training data.
-- `riyasewana_search_20260220_174117.csv` — Raw scraped Sri Lankan vehicle dataset.
+- `app.py` - Streamlit web application (`Fair Price Checker`).
+- `requirements.txt` - Dependencies (`scikit-learn==1.6.1` pinned to match serialized model).
+- `AutoWorth_LK.ipynb` - End-to-end Google Colab notebook (EDA, preprocessing, 5-fold CV, tuning, evaluation, Gradio UI).
+- `autoworth_model.pkl` - Serialized trained scikit-learn pipeline.
+- `vehicle_options.csv` - Dropdown/input reference options derived from training data.
+- `riyasewana_search_20260220_174117.csv` - Raw scraped Sri Lankan vehicle dataset.
 
 ## Run Locally / Streamlit Cloud
 ```bash
